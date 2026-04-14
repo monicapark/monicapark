@@ -1,7 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
 @import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css');
 
-/* ─── Reset & Base ─── */
 *, *::before, *::after {
   box-sizing: border-box;
   margin: 0;
@@ -24,7 +23,6 @@ a {
   color: inherit;
 }
 
-/* ─── Header ─── */
 .header {
   display: flex;
   justify-content: space-between;
@@ -59,197 +57,189 @@ a {
   opacity: 1;
 }
 
-/* ─── Hero / Carousel ─── */
 .hero {
   position: relative;
   border-bottom: 1px solid #E0DFDB;
 }
 
-.carousel {
+.hero-visual {
   width: 100%;
   overflow: hidden;
-}
-
-.carousel-track {
-  display: flex;
-  width: 200%;
-  transition: transform 0.75s cubic-bezier(0.77, 0, 0.175, 1);
+  cursor: crosshair;
 }
 
 .c-slide {
-  width: 50%;
+  width: 100%;
   height: 820px;
   position: relative;
   overflow: hidden;
-  flex-shrink: 0;
 }
 
-/* Arrow navigation */
-.carousel-arrows {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  padding: 16px 40px;
-  border-top: 1px solid #E0DFDB;
+.s2 {
+  background:
+    radial-gradient(circle at 52% 48%, rgba(28, 82, 232, 0.18), transparent 28%),
+    linear-gradient(135deg, #111111 0%, #0B0B0B 58%, #161616 100%);
 }
-
-.c-arrow {
-  background: none;
-  border: none;
-  font-size: 22px;
-  cursor: pointer;
-  color: #1A1A1A;
-  padding: 4px 8px;
-  line-height: 1;
-  transition: opacity 0.2s;
-}
-
-.c-arrow:hover { opacity: 0.4; }
-
-.c-arrow-count {
-  font-size: 14px;
-  font-weight: 500;
-  letter-spacing: 0.04em;
-  color: #1A1A1A;
-  opacity: 0.5;
-}
-
-/* ─── Slide 1: Grid ─── */
-.s1 {
-  background: #FFFFFF;
-  background-image:
-    repeating-linear-gradient(0deg, transparent, transparent 79px, rgba(180,205,255,0.55) 79px, rgba(180,205,255,0.55) 80px),
-    repeating-linear-gradient(90deg, transparent, transparent 99px, rgba(255,180,170,0.4) 99px, rgba(255,180,170,0.4) 100px);
-}
-
-.s1-yellow {
-  position: absolute; left: 0; top: 0; bottom: 0;
-  width: 14%; background: #F5C520;
-}
-.s1-orange {
-  position: absolute; right: 0; top: 0;
-  width: 36%; height: 47%; background: #FF3D00;
-}
-.s1-green {
-  position: absolute; right: 0; bottom: 0;
-  width: 36%; height: 43%; background: #0B7834;
-}
-.s1-stripes {
-  position: absolute; left: 15%; bottom: 0;
-  height: 42%; display: flex; gap: 7px;
-  align-items: stretch; padding-left: 18px;
-}
-.s1-stripes span { display: block; width: 13px; background: #1C52E8; }
-
-.s1-headline {
-  position: absolute; left: 16%; top: 50%;
-  transform: translateY(-52%);
-  font-size: clamp(44px, 8.5vw, 116px);
-  font-weight: 800; line-height: 0.9;
-  letter-spacing: -0.03em; color: #FF3D00; z-index: 2;
-}
-.s1-caption {
-  position: absolute; left: 16%; bottom: 18px;
-  font-size: 11px; letter-spacing: 0.09em;
-  text-transform: uppercase; opacity: 0.45; z-index: 2;
-}
-
-/* ─── Slide 2: Dark Geo ─── */
-.s2 { background: #0D0D0D; }
 
 .s2-circle {
   position: absolute;
-  width: 62%; padding-bottom: 62%; border-radius: 50%;
+  width: 62%;
+  padding-bottom: 62%;
+  border-radius: 50%;
   background: #1C52E8;
-  top: 50%; left: 22%; transform: translateY(-50%);
-}
-.s2-rect-l {
-  position: absolute; left: 4%; top: 10%;
-  width: 16%; height: 72%; border-radius: 100px; background: #FF4500;
-}
-.s2-rect-br {
-  position: absolute; right: 4%; bottom: 9%;
-  width: 17%; height: 44%; border-radius: 12px; background: #FFD600;
-}
-.s2-rect-tr {
-  position: absolute; right: 4%; top: 9%;
-  width: 17%; height: 26%; border-radius: 12px; background: #22C55E;
-}
-.s2-bar {
-  position: absolute; left: 22%; top: 50%;
+  top: 50%;
+  left: 22%;
   transform: translateY(-50%);
-  background: #FFD600; color: #0D0D0D;
-  font-size: 13px; font-weight: 500;
-  padding: 9px 22px; border-radius: 100px;
-  z-index: 3; display: flex; align-items: center; gap: 10px;
+  box-shadow: 0 0 80px rgba(28, 82, 232, 0.18);
 }
-.s2-bar span { opacity: 0.4; font-size: 11px; }
+
+.s2-rect-l {
+  position: absolute;
+  left: 4%;
+  top: 10%;
+  width: 16%;
+  height: 72%;
+  border-radius: 100px;
+  background: #FF4500;
+}
+
+.s2-rect-br {
+  position: absolute;
+  right: 4%;
+  bottom: 9%;
+  width: 17%;
+  height: 44%;
+  border-radius: 12px;
+  background: #FFD600;
+}
+
+.s2-rect-tr {
+  position: absolute;
+  right: 4%;
+  top: 9%;
+  width: 17%;
+  height: 26%;
+  border-radius: 12px;
+  background: #22C55E;
+}
+
+.s2-bar {
+  position: absolute;
+  left: 22%;
+  top: 50%;
+  width: min(26vw, 280px);
+  height: 42px;
+  transform: translateY(-50%);
+  border-radius: 999px;
+  background: rgba(255, 214, 0, 0.95);
+  z-index: 3;
+}
 
 .s2-headline {
-  position: absolute; right: 5%; bottom: 9%;
-  font-size: clamp(34px, 6vw, 84px); font-weight: 800;
-  line-height: 0.9; letter-spacing: -0.03em;
-  color: #FFFFFF; text-align: right; z-index: 4;
+  position: absolute;
+  right: 5%;
+  bottom: 9%;
+  font-size: clamp(34px, 6vw, 84px);
+  font-weight: 800;
+  line-height: 0.9;
+  letter-spacing: -0.03em;
+  color: #FFFFFF;
+  text-align: right;
+  z-index: 4;
 }
 
-/* ─── Slide 3: Type Pattern ─── */
-.s3 { background: #2D27CC; }
-
-.s3-grid {
-  position: absolute; inset: 0;
-  display: flex; flex-direction: column;
-}
-.s3-row {
-  flex: 1; display: flex; align-items: center;
-  overflow: hidden; white-space: nowrap;
-}
-.s3-row.s3-flip { transform: rotate(180deg); }
-
-.s3-row span {
-  font-size: clamp(56px, 8.5vw, 124px);
-  font-weight: 900; letter-spacing: -0.02em;
-  line-height: 1; padding: 0 14px; flex-shrink: 0;
-}
-.s3a { color: #FF3D00; }
-.s3b { color: #22C55E; }
-
-/* ─── Slide 4: Statement ─── */
-.s4 { background: #FF3D00; }
-
-.s4-dots {
-  position: absolute; top: 36px; left: 40px;
-  display: flex; gap: 9px;
-}
-.s4-dots span {
-  display: block; width: 11px; height: 11px;
-  border-radius: 50%; background: rgba(255,255,255,0.9);
-}
-.s4-headline {
-  position: absolute; left: 40px; bottom: 40px;
-  font-size: clamp(36px, 6.5vw, 92px); font-weight: 900;
-  line-height: 0.88; letter-spacing: -0.04em; color: #FFFFFF;
-}
-.s4-tagline {
-  position: absolute; right: 40px; top: 50%;
-  transform: translateY(-50%);
-  font-size: 11px; font-weight: 500;
-  letter-spacing: 0.15em; text-transform: uppercase;
-  color: rgba(255,255,255,0.6);
-  writing-mode: vertical-rl;
+.s2-hover-ui {
+  --hover-x: 50%;
+  --hover-y: 50%;
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+  z-index: 5;
 }
 
-/* ─── Responsive Hero ─── */
-@media (max-width: 600px) {
-  .c-slide { height: 320px; }
-  .s1-stripes span { width: 9px; }
-  .s1-stripes { gap: 5px; padding-left: 12px; }
-  .carousel-nav { left: 24px; bottom: 16px; }
-  .s4-dots { top: 24px; left: 24px; }
-  .s4-headline { left: 24px; bottom: 24px; }
-  .s4-tagline { right: 24px; }
+.s2-hover-ui.is-visible {
+  opacity: 1;
 }
 
-/* ─── Project List ─── */
+.s2-hover-core {
+  position: absolute;
+  left: var(--hover-x);
+  top: var(--hover-y);
+  width: 14px;
+  height: 14px;
+  margin-left: -7px;
+  margin-top: -7px;
+  border-radius: 50%;
+  background: #F5F4F0;
+  box-shadow: 0 0 0 10px rgba(245, 244, 240, 0.12);
+}
+
+.s2-hover-core::before,
+.s2-hover-core::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 168px;
+  border-top: 1px dashed rgba(245, 244, 240, 0.55);
+  transform-origin: left center;
+}
+
+.s2-hover-core::before {
+  transform: rotate(-24deg);
+}
+
+.s2-hover-core::after {
+  transform: rotate(104deg);
+}
+
+.s2-hover-ring {
+  position: absolute;
+  left: var(--hover-x);
+  top: var(--hover-y);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 104px;
+  height: 104px;
+  margin-left: -52px;
+  margin-top: -52px;
+  border-radius: 50%;
+  border: 1px solid rgba(245, 244, 240, 0.6);
+  color: #F5F4F0;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  backdrop-filter: blur(8px);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+}
+
+.s2-hover-ring::after {
+  content: '';
+  position: absolute;
+  inset: 9px;
+  border: 1px solid rgba(245, 244, 240, 0.18);
+  border-radius: 50%;
+}
+
+.s2-hover-ring-art {
+  transform: translate(-132px, -34px);
+  background: rgba(255, 69, 0, 0.2);
+}
+
+.s2-hover-ring-people {
+  transform: translate(42px, -110px);
+  background: rgba(34, 197, 94, 0.2);
+}
+
+.s2-hover-ring-brand {
+  transform: translate(112px, 38px);
+  background: rgba(28, 82, 232, 0.22);
+}
+
 .list-section {
   padding: 0 40px;
 }
@@ -297,14 +287,101 @@ a {
   letter-spacing: 0.02em;
 }
 
-/* ─── Responsive ─── */
+@media (max-width: 900px) {
+  .c-slide {
+    height: 620px;
+  }
+
+  .s2-bar {
+    width: 220px;
+    height: 34px;
+  }
+
+  .s2-hover-ring {
+    min-width: 86px;
+    height: 86px;
+    margin-left: -43px;
+    margin-top: -43px;
+    font-size: 11px;
+    letter-spacing: 0.12em;
+  }
+
+  .s2-hover-core::before,
+  .s2-hover-core::after {
+    width: 138px;
+  }
+
+  .s2-hover-ring-art {
+    transform: translate(-104px, -26px);
+  }
+
+  .s2-hover-ring-people {
+    transform: translate(32px, -88px);
+  }
+
+  .s2-hover-ring-brand {
+    transform: translate(86px, 34px);
+  }
+
+  .project-item {
+    grid-template-columns: minmax(0, 1fr) 140px 80px;
+    column-gap: 20px;
+  }
+
+  .project-name {
+    width: auto;
+  }
+}
+
 @media (max-width: 600px) {
   .header {
     padding: 20px 24px;
   }
 
+  .brand,
+  .nav-info {
+    font-size: 21px;
+  }
+
   .list-section {
     padding: 0 24px;
+  }
+
+  .c-slide {
+    height: 420px;
+  }
+
+  .s2-circle {
+    width: 78%;
+    padding-bottom: 78%;
+    left: 15%;
+  }
+
+  .s2-rect-l {
+    width: 18%;
+    height: 68%;
+  }
+
+  .s2-rect-br,
+  .s2-rect-tr {
+    right: 5%;
+    width: 19%;
+  }
+
+  .s2-bar {
+    left: 20%;
+    width: 160px;
+    height: 28px;
+  }
+
+  .s2-headline {
+    right: 6%;
+    bottom: 7%;
+    font-size: clamp(28px, 11vw, 52px);
+  }
+
+  .s2-hover-ui {
+    display: none;
   }
 
   .project-item {
@@ -319,12 +396,12 @@ a {
     font-size: 18px;
   }
 
-  .project-category {
+  .project-category,
+  .project-year {
     font-size: 14px;
   }
 
   .project-year {
-    font-size: 14px;
     text-align: right;
   }
 }
