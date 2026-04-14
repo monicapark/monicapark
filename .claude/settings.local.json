@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.museumsan.org)",
+      "WebSearch",
+      "WebFetch(domain:namu.wiki)",
+      "WebFetch(domain:brunch.co.kr)",
+      "WebFetch(domain:arimame1.dothome.co.kr)",
+      "WebFetch(domain:koreaartguide.com)",
+      "WebFetch(domain:c3korea.com)",
+      "WebFetch(domain:v.daum.net)",
+      "WebFetch(domain:ko.wikipedia.org)",
+      "WebFetch(domain:archivist.kr)"
+    ]
+  }
+}
